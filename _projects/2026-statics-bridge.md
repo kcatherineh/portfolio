@@ -5,7 +5,7 @@ description: with uniformly distributed load
 technologies:
   - f
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/spaceship-design.jpg
+image: /assets/images/fig1.png
 imagealt: f
 ---
 
