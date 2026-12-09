@@ -6,7 +6,7 @@ technologies:
   - f
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/fig1.png
-imagealt: f
+imagealt: Warren truss under a uniformly distributed pedestrian load
 ---
 
 
@@ -48,7 +48,7 @@ Using superposition, the internal loads found in each case will be summed to fin
 
 **Fig. 1. Given conditions.**
 
-![image]({{ "/assets/images/fig1.png" | relative_url }})
+![Warren truss under a uniformly distributed pedestrian load]({{ "/assets/images/fig1.png" | relative_url }})
 
 We can write the point loads in terms of self-weights and simplify due to symmetry:
 
@@ -62,7 +62,7 @@ Using $W_{i}=\rho V_{i}g=\rho g AL_{i}$, a formula was written for the self-weig
 
 **Fig. 2. Overall free body diagrams.**
 
-![image]({{ "/assets/images/fig2.png" | relative_url }})
+![Warren truss load cases with nodal forces and support reactions]({{ "/assets/images/fig2.png" | relative_url }})
 
 Taking ${} \sum \ \vec{F}\cdot \hat{\imath}= 0$ for all four cases, we find all horizontal reactions at $A$ are zero.
 
@@ -73,7 +73,7 @@ R_{0}=\frac{w_{\text{eff}}}{2} \quad \quad \quad R_{EG}=F_{EG} \quad \quad \quad
 
 **Fig. 3. Case 0, joint A analysis.**
 
-![image]({{ "/assets/images/spaceship-design.jpg" | relative_url }})
+![Free-body diagram of joint A, showing the reaction, load, and member forces]({{ "/assets/images/fig3.png" | relative_url }})
 
 All joints in all cases can be analyzed in the manner shown in Fig. 3, the method of joints, taking into account different loading conditions. 
 
@@ -146,9 +146,9 @@ Hence I simply plugged in all of these known values and compared which unit load
 
 **Fig. 6. Unit load method FBDs for three possible locations of deflection.**
 
-![image]({{ "/assets/images/spaceship-design.jpg" | relative_url }})
+![Unit-load diagrams at joints E, B, and F for the deflection calculations]({{ "/assets/images/fig4_1.png" | relative_url }})
 
-![image]({{ "/assets/images/spaceship-design.jpg" | relative_url }})
+![Unit-load diagrams with support reactions for the E, B, and F deflection cases]({{ "/assets/images/fig4_2.png" | relative_url }})
 
 Same as before, the horizontal reactions are zero.
 
@@ -166,7 +166,7 @@ The truss with these loadings can again be analyzed using method of joints shown
 
 **Fig. 7. Tables solving for deflection.** 
 
-![image]({{ "/assets/images/spaceship-design.jpg" | relative_url }})
+![Table of member forces and unit-load contributions used to calculate deflection]({{ "/assets/images/fig7.png" | relative_url }})
 
 Maximum magnitude of deflection: $\delta_{\text{max}}=0.0118 \text{ m}$.
 
