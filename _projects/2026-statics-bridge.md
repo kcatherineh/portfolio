@@ -3,9 +3,9 @@ layout: project
 title: Bridge Truss Design
 description: with uniformly distributed load
 technologies:
-  - f
+  - spreadsheet
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/fig1.png
+image: /assets/images/fig4_1.png
 imagealt: Warren truss under a uniformly distributed pedestrian load
 ---
 
@@ -15,7 +15,7 @@ imagealt: Warren truss under a uniformly distributed pedestrian load
 The design specifications are as follows:
 - Bridge span $L = 12 \text{ m}$
 - Truss height $H:[2.0,3.0] \text{ m}$
-- Bridge width $w = 2.0 \text{ m}$
+- Bridge width $2.0 \text{ m}$
 -  Uniformly distributed pedestrian load $w$ with maximum total vertical load $w_{\text{eff}}=30 \text{ kN}$
 - Maximum allowable vertical deflection $\delta=25 \text{ mm}$
 - Supports: Pin and roller
@@ -197,7 +197,7 @@ m=\sum\limits_{i=1}^{n} \ \rho AL_{i}=19.4 \text{ kg}
 
 ![fig8]({{ "/assets/images/fig8.png" | relative_url }})
 
-$$A=1.08 \text{ cm}^2 \quad \quad r= 0.587 \text{ cm} \quad \quad m = 19.4 \text{ kg}$$
+$$A=1.08 \text{ cm}^2 \quad \quad r= 0.587 \text{ cm} \quad \quad m = 19.4 \text{ kg} \quad \quad \text{width}=2.0 \text{ m}$$
 
 
 # Next steps
