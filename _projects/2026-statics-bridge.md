@@ -33,9 +33,7 @@ Design choices:
 - Warren truss with three (3) panels
 - Cylindrical members
 
-<br>
-
-# Calculations
+# Meeting Design Specifications
 ## (1/2) Internal Load Requirement
 
 Explanation of cases (see below):
@@ -67,9 +65,9 @@ Using $W_{i}=\rho V_{i}g=\rho g AL_{i}$, a formula was written for the self-weig
 Taking ${} \sum \ \vec{F}\cdot \hat{\imath}= 0$ for all four cases, we find all horizontal reactions at $A$ are zero.
 
 Taking ${} \sum \ \vec{F}\cdot \hat{\jmath}= 0$ for all four cases, we find:
-$$\begin{array}{l}
+$$\displaylines{
 R_{0}=\frac{w_{\text{eff}}}{2} \quad \quad \quad R_{EG}=F_{EG} \quad \quad \quad R_{F}=\frac{F_{F}}{2}\quad \quad \quad R_{BC}=F_{BC}.
-\end{array}$$
+}$$
 
 **Fig. 3. Case 0, joint A analysis.**
 
@@ -77,7 +75,7 @@ R_{0}=\frac{w_{\text{eff}}}{2} \quad \quad \quad R_{EG}=F_{EG} \quad \quad \quad
 
 All joints in all cases can be analyzed in the manner shown in Fig. 3, the method of joints, taking into account different loading conditions. 
 
-Internal loads ${} T_{i} {}$ were solved for in terms of $w,F_{EG},F_{F},F_{BC}$ via method of joints, and the formulas for $T_{i}$ and their corresponding normal stresses $\sigma_{i}$ input into a spreadsheet with one table for each case. As of now, the area $A= 1 \text{ m}^2$ is still a guess, so the values $T_{i}$, $\sigma_{i}$ are placeholders. 
+Internal loads $T_{i}$ were solved for in terms of $w,F_{EG},F_{F},F_{BC}$ via method of joints, and the formulas for $T_{i}$ and their corresponding normal stresses $\sigma_{i}$ input into a spreadsheet with one table for each case. As of now, the area $A= 1 \text{ m}^2$ is still a guess, so the values $T_{i}$, $\sigma_{i}$ are placeholders. 
 
 **Fig. 4. Empty table of $T_{i}$, $\sigma_{i}$, all cases.**
 
@@ -109,7 +107,7 @@ Changing the spreadsheet boxes containing the values for $A,H,\rho,\sigma_{\text
 6. Decrease $A$ until $\sigma_{\text{max}}=\sigma_{\text{allowed}}$.
 7. Repeat steps 5-6 until $H=3.0 \text{ m}$.
 
-The smallest $A$ recorded is the minimum cross sectional area I found for the members based on static analysis. I found
+The smallest $A$ recorded is the minimum cross sectional area I found for the members based on stress analysis. I found
 $$A=0.000108 \text{ m}^2.$$
 
 **Fig. 5. Final table of $T_{i}$, $\sigma_{i}$ choosing $A=0.000108 \text{ m}^2$**.
@@ -153,6 +151,7 @@ Hence I simply plugged in all of these known values and compared which unit load
 Same as before, the horizontal reactions are zero.
 
 Taking $\sum \ \vec{F}\cdot \hat{\jmath}= 0$ and ${} \sum \vec{M}\cdot \hat{k}$ for all three we find the left vertical reactions:
+
 $$
 R_{(E,G),l}=\frac{5}{6} \quad \quad \quad R_{(B,C),l}=\frac{2}{3} \quad \quad \quad R_{\delta F}=\frac{1}{2}
 $$
@@ -188,10 +187,19 @@ A=0.000108 \text{ m}^2=\pi r^2
 }$$
 
 $$\displaylines{
-W=\sum\limits_{i=1}^{n} \ \rho AL_{i}=19.4 \text{ kg}
+m=\sum\limits_{i=1}^{n} \ \rho AL_{i}=19.4 \text{ kg}
 }$$
 
 
-## Next steps
+# Final Design
+
+**Fig. 8. Final design with dimensions.**
+
+![fig8]({{ "/assets/images/fig8.png" | relative_url }})
+
+$$A=1.08 \text{ cm}^2 \quad \quad r= 0.587 \text{ cm} \quad \quad m = 19.4 \text{ kg}$$
+
+
+# Next steps
 
 This is the minimum area and weight found assuming an idealized truss. In reality, this truss will bend due to the members' self-weight, and real joints are not idealized pins, so joints will additionally contribute bending moment. The conclusion is that steel is incredibly strong in tension for requiring so slim a member to support dozens of pedestrians. I would recommend doing further analysis factoring in bending and buckling for precaution.
