@@ -17,7 +17,7 @@ One or two sentences: what you are studying, and what you are looking for next.
 
 ## Education
 - **University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
+  *Bachelor of Science in Civil Engineering*  
   Graduation: Month, Year
 
 ---

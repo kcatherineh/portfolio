@@ -129,7 +129,7 @@ I calculated the vertical deflection for E,B,F, which also accounts for C,G due 
 
 The unit load method solves for deflection at the joint and in the direction where the unit load is applied via
 $$
-\delta_{\text{joint}}=\sum\limits_{i=1}^{n} \ \frac{T_{i}k_{i}L_{i}}{E_{i}A_{i}}=\frac{T_{i}k_{i}L_{i}}{EA_{i}}
+\delta_{\text{joint}}=\sum\limits_{i=1}^{n} \ \frac{T_{i}k_{i}L_{i}}{E_{i}A_{i}}=\sum\limits_{i=1}^{n}\frac{T_{i}k_{i}L_{i}}{EA_{i}}
 $$
 where
 - ${} T: {}$ internal tension
@@ -203,3 +203,7 @@ $$A=1.08 \text{ cm}^2 \quad \quad r= 0.587 \text{ cm} \quad \quad m = 19.4 \text
 # Next steps
 
 This is the minimum area and weight found assuming an idealized truss. In reality, this truss will bend due to the members' self-weight, and real joints are not idealized pins, so joints will additionally contribute bending moment. The conclusion is that steel is incredibly strong in tension for requiring so slim a member to support dozens of pedestrians. I would recommend doing further analysis factoring in bending and buckling for precaution.
+
+# References
+
+Unit Load Method: [https://www.youtube.com/watch?v=YukBzM74a1Q](https://www.youtube.com/watch?v=YukBzM74a1Q)
