@@ -21,6 +21,7 @@ The design specifications are as follows:
 - Supports: Pin and roller
 - Structural configuration: Planar, pin-jointed truss
 - Symmetric about center
+- Symmetric between two longitudinal trusses
 
 Assumptions:
 - Idealized pin joints
@@ -81,14 +82,14 @@ Internal loads $T_{i}$ were solved for in terms of $w,F_{EG},F_{F},F_{BC}$ via m
 
 **Case ____**
 
-|  Member   |  $T \text{ (N)}$   |  $T_x \text{ (N)}$   |   $T_{y}\text{ (N)}$  |
-| :---: | :---: | :---: | :---: |
-|  **AB**   |     |  ———   |  ———  |
-|  **BC**   |     |  ———   |   ———  |
-|  **EF**   |     |  ———   |  ———   |
-|  **AE**   |     |     |     |
-|  **BE**   |     |     |     |
-|  **BF**   |     |     |     |
+|  Member   |  $T \text{ (N)}$   |  $T_x \text{ (N)}$   |   $T_{y}\text{ (N)}$  | $\sigma_{i}$  |
+| :---: | :---: | :---: | :---: | :---: |
+|  **AB**   |     |  ———   |  ———  |   |
+|  **BC**   |     |  ———   |   ———  |   |
+|  **EF**   |     |  ———   |  ———   |   |
+|  **AE**   |     |     |     |   |
+|  **BE**   |     |     |     |   |
+|  **BF**   |     |     |     |   |
 
 
 Accounting for safety:
@@ -98,7 +99,7 @@ $$
 \end{array}
 $$
 
-Changing the spreadsheet boxes containing the values for $A,H,\rho,\sigma_{\text{fail}}$ allows quick comparison of the weight of the truss for different materials and dimensions. My manual process for minimizing weight was as follows:
+Changing the spreadsheet boxes containing the values for $A,H,\rho,\sigma_{\text{fail}}$ allows quick comparison of the weight of the truss for different materials and dimensions. The maximum stress is picked from largest value of the absolute values of the $\sigma_i$ column. My manual process for minimizing weight was as follows:
 1. Choose the material and input $\rho,\sigma_{\text{fail}}$.
 2. Choose height $H=2.0 \text{ m}$.
 3. Decrease $A$ until $\sigma_{\text{max}}=\sigma_{\text{allowed}}$.
