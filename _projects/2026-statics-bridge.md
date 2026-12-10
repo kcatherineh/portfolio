@@ -188,8 +188,11 @@ A=0.000108 \text{ m}^2=\pi r^2
 }$$
 
 $$\displaylines{
-m=\sum\limits_{i=1}^{n} \ \rho AL_{i}=19.4 \text{ kg}
+m_{\text{truss}}=\sum\limits_{i=1}^{n} \ \rho AL_{i}=19.4 \text{ kg}
 }$$
+
+This is the mass of one truss. The bridge has two trusses total, one on either side.
+$$m_{\text{bridge}}=38.8 \text{ kg}$$
 
 
 # Final Design
@@ -198,7 +201,7 @@ m=\sum\limits_{i=1}^{n} \ \rho AL_{i}=19.4 \text{ kg}
 
 ![fig8]({{ "/assets/images/fig8.png" | relative_url }})
 
-$$A=1.08 \text{ cm}^2 \quad \quad r= 0.587 \text{ cm} \quad \quad m = 19.4 \text{ kg} \quad \quad \text{width}=2.0 \text{ m}$$
+$$A=1.08 \text{ cm}^2 \quad \quad r= 0.587 \text{ cm} \quad \quad m = 38.8 \text{ kg} \quad \quad \text{width}=2.0 \text{ m}$$
 
 
 # Next steps
