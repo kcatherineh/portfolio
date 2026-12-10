@@ -82,7 +82,7 @@ Internal loads $T_{i}$ were solved for in terms of $w,F_{EG},F_{F},F_{BC}$ via m
 
 **Case ____**
 
-|  Member   |  $T \text{ (N)}$   |  $T_x \text{ (N)}$   |   $T_{y}\text{ (N)}$  | $\sigma_{i} \frac{\text{N}}{\text{m}^2}$  |
+|  Member   |  $T \text{ (N)}$   |  $T_x \text{ (N)}$   |   $T_{y}\text{ (N)}$  | $\sigma_{i} \left(\frac{\text{N}}{\text{m}^2}\right)$  |
 | :---: | :---: | :---: | :---: | :---: |
 |  **AB**   |     |  ———   |  ———  |   |
 |  **BC**   |     |  ———   |   ———  |   |
